@@ -79,7 +79,3 @@ Full-stack platform replacing paper muster rolls and manual PF/ESI compliance fo
 </p>
 
 ---
-
-## Let's Connect
-
-I'm open to thoughtful teams building ambitious products. If you're working on something interesting in AI, full-stack, or applied ML — let's talk.
