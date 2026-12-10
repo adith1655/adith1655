@@ -83,7 +83,3 @@ Full-stack platform replacing paper muster rolls and manual PF/ESI compliance fo
 ## Let's Connect
 
 I'm open to thoughtful teams building ambitious products. If you're working on something interesting in AI, full-stack, or applied ML — let's talk.
-
-📧 **adithnambiar27@gmail.com**  
-📸 **[@not._adith](https://www.instagram.com/not._adith)**  
-💼 **[LinkedIn](https://www.linkedin.com/in/adith-nambiar-8889341b6)**
