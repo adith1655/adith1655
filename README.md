@@ -20,32 +20,37 @@
 | [**asama-ai-labs/redpool**](https://github.com/asama-ai-labs/redpool)<br/>Proxy that normalizes server-management APIs across vendors | Unreachable servers returned a 500 or 404 with an empty error. Refused connections now return 502 and timeouts return 504, with the cause logged. | [Merged, #41](https://github.com/asama-ai-labs/redpool/pull/41) |
 | [**clipy-recorder/clipy**](https://github.com/clipy-recorder/clipy)<br/>AI-native screen recorder | Some JSON config errors gave no location. Every syntax error now names its line and column. | [Merged, #465](https://github.com/clipy-recorder/clipy/pull/465) |
 
+## Experience
+
+- **AI Intern, Electrasaur LLP** (May to Jul 2026): developed predictive machine learning models for electric vehicle charging infrastructure
+- **AI Fairness Engineer, Industry Capstone, Deloitte** (Oct 2025 to Feb 2026): built a human-in-the-loop system for fair student loan decisions and measured bias across demographic groups
+
 ## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/adith1655/ConstructPay">ConstructPay</a></h3>
-      <p>Payroll and workforce platform for Indian construction firms, with four user roles, multi-site time tracking, approvals and AI bill scanning.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>PostgreSQL</code></p>
-      <p><a href="https://construct-pay.vercel.app">Live demo</a></p>
+      <h3><a href="https://github.com/adith1655/conversational-ai-platform">Conversational AI Platform</a></h3>
+      <p>AI concierge for a resort website. Answers guest questions, checks room availability, takes bookings and hands over to the resort manager on request.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Gemini API</code></p>
+      <p><a href="https://conversational-ai-platform-u5dk.onrender.com">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/adith1655/UWSD">UWSD</a></h3>
-      <p>Campus security platform that brings face recognition, visitor management, vehicle tracking and guard dashboards into one system. Team project.</p>
-      <p><code>Next.js</code> <code>FastAPI</code> <code>DeepFace</code> <code>YOLO</code></p>
+      <h3><a href="https://github.com/adith1655/UWSD">UWSD Surveillance</a></h3>
+      <p>Real-time face recognition for campus security, with stored profiles, three security tiers, movement history and a REST API for CCTV. Team project.</p>
+      <p><code>Python</code> <code>OpenCV</code> <code>TensorFlow</code> <code>PostgreSQL</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/adith1655/llm-extraction-pipeline">LLM Extraction Pipeline</a></h3>
+      <p>Turns text files, PDFs and web pages into structured JSON, CSV and summary reports. Retries rate limits and repairs malformed JSON.</p>
+      <p><code>Python</code> <code>Groq</code> <code>Llama 3</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/adith1655/Multi-Object-Tracking">Multi-Object Tracking</a></h3>
       <p>Detects people in sports videos and gives each one a persistent ID from frame to frame. Runs from a web UI or the command line.</p>
       <p><code>Python</code> <code>YOLOv8</code> <code>ByteTrack</code> <code>Gradio</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/adith1655/llm-extraction-pipeline">LLM Extraction Pipeline</a></h3>
-      <p>Turns text files, PDFs and URLs into structured JSON and CSV. Retries rate limits, repairs malformed JSON and skips bad inputs.</p>
-      <p><code>Python</code> <code>Groq</code> <code>Llama 3</code></p>
     </td>
   </tr>
 </table>
@@ -54,15 +59,23 @@
   <summary><b>More projects</b></summary>
   <br/>
 
+- [**Gender Classification**](https://github.com/adith1655/gender-classification-python): CNN trained on CelebA face images with TensorFlow and Keras
+- [**Nifty 50 Price Prediction**](https://github.com/adith1655/stock-price-prediction): linear regression model that forecasts closing prices for the next 5 trading days
 - [**CloudPulse**](https://github.com/adith1655/cloudpulse-mern): incident and uptime tracker built with MongoDB, Express, React and Node.js
-- [**Conversational AI Platform**](https://github.com/adith1655/conversational-ai-platform): multi-turn chat with session memory, using FastAPI and Gemini
 
 </details>
+
+## Awards
+
+- **Student Excellence Award 2026**, Dept. of AI & Machine Learning, Manipal University Jaipur
+- **2nd place**, Smart Campus Hackathon 2026
+- **3rd place**, AI Powered Solution Expo 2026
+- **3rd place out of 120 teams**, Techno-Entrepreneurial Ideathon 2025
 
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,tailwind,nodejs,express,fastapi,tensorflow,pytorch,opencv,postgres,mongodb,prisma,docker,git&perline=9" alt="Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, TensorFlow, PyTorch, OpenCV, PostgreSQL, MongoDB, Prisma, Docker, Git"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,tensorflow,pytorch,opencv,sklearn,fastapi,react,nodejs,flutter,postgres,mongodb,redis,docker,aws,azure,gcp,linux,git&perline=11" alt="Python, C++, JavaScript, TypeScript, TensorFlow, PyTorch, OpenCV, scikit-learn, FastAPI, React, Node.js, Flutter, PostgreSQL, MongoDB, Redis, Docker, AWS, Azure, Google Cloud, Linux, Git"/>
 </p>
 
 ## GitHub stats
