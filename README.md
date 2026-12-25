@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-theta-ivory-swzgkmued7.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://adith.tech"><img src="https://img.shields.io/badge/Portfolio-059669?style=for-the-badge" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/adith-nambiar-8889341b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:adithnambiar27@gmail.com"><img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge" alt="Email"/></a>
 </p>
