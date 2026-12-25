@@ -1,81 +1,86 @@
-<h1 align="center">Hi, I'm Adith Nambiar 👋</h1>
+<h1 align="center">Adith Nambiar</h1>
 
 <p align="center">
-  <b>Software Engineer · AI/ML Engineer</b><br/>
-  Building AI-powered systems — from computer vision to production pipelines.
+  I build computer vision, LLM and full-stack systems.<br/>
+  B.Tech CSE (AI &amp; ML) at Manipal University Jaipur, class of 2027
 </p>
 
 <p align="center">
-  <a href="mailto:adithnambiar27@gmail.com">📧 adithnambiar27@gmail.com</a> &nbsp;|&nbsp;
-  <a href="https://www.instagram.com/not._adith">📸 @not._adith</a> &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/adith-nambiar-8889341b6">💼 LinkedIn</a>
+  <a href="https://portfolio-theta-ivory-swzgkmued7.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/adith-nambiar-8889341b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:adithnambiar27@gmail.com"><img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge" alt="Email"/></a>
 </p>
 
----
+<p align="center"><b>Open to internships in ML, computer vision and software engineering.</b></p>
 
-## About Me
+## Open source
 
-I'm a software engineer focused on AI/ML and full-stack development. I enjoy building things that solve real problems — from AI surveillance systems to construction payroll platforms. Most of my work sits at the intersection of deep learning and production-ready software.
+| Project | What I fixed | Status |
+| :-- | :-- | :-- |
+| [**asama-ai-labs/redpool**](https://github.com/asama-ai-labs/redpool)<br/>Proxy that normalizes server-management APIs across vendors | Unreachable servers returned a 500 or 404 with an empty error. Refused connections now return 502 and timeouts return 504, with the cause logged. | [Merged, #41](https://github.com/asama-ai-labs/redpool/pull/41) |
+| [**clipy-recorder/clipy**](https://github.com/clipy-recorder/clipy)<br/>AI-native screen recorder | Some JSON config errors gave no location. Every syntax error now names its line and column. | [Merged, #465](https://github.com/clipy-recorder/clipy/pull/465) |
 
-- 🔭 Currently working on **UWSD** — an AI-powered face recognition & surveillance detection system
-- 🤖 Passionate about **computer vision**, **LLMs**, and **conversational AI**
-- 🛠️ Primary stack: **TypeScript**, **Python**, **React**
-- 📬 Open to: software engineering roles, AI/ML engineering roles, and interesting collaborations
+## Featured projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/adith1655/ConstructPay">ConstructPay</a></h3>
+      <p>Payroll and workforce platform for Indian construction firms, with four user roles, multi-site time tracking, approvals and AI bill scanning.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+      <p><a href="https://construct-pay.vercel.app">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/adith1655/UWSD">UWSD</a></h3>
+      <p>Campus security platform that brings face recognition, visitor management, vehicle tracking and guard dashboards into one system. Team project.</p>
+      <p><code>Next.js</code> <code>FastAPI</code> <code>DeepFace</code> <code>YOLO</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/adith1655/Multi-Object-Tracking">Multi-Object Tracking</a></h3>
+      <p>Detects people in sports videos and gives each one a persistent ID from frame to frame. Runs from a web UI or the command line.</p>
+      <p><code>Python</code> <code>YOLOv8</code> <code>ByteTrack</code> <code>Gradio</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/adith1655/llm-extraction-pipeline">LLM Extraction Pipeline</a></h3>
+      <p>Turns text files, PDFs and URLs into structured JSON and CSV. Retries rate limits, repairs malformed JSON and skips bad inputs.</p>
+      <p><code>Python</code> <code>Groq</code> <code>Llama 3</code></p>
+    </td>
+  </tr>
+</table>
 
-## Tech Stack
+<details>
+  <summary><b>More projects</b></summary>
+  <br/>
 
-**Languages**
+- [**CloudPulse**](https://github.com/adith1655/cloudpulse-mern): incident and uptime tracker built with MongoDB, Express, React and Node.js
+- [**Conversational AI Platform**](https://github.com/adith1655/conversational-ai-platform): multi-turn chat with session memory, using FastAPI and Gemini
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+</details>
 
-**AI / ML**
+## Tech stack
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFAA?style=flat&logoColor=black)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=google&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,tailwind,nodejs,express,fastapi,tensorflow,pytorch,opencv,postgres,mongodb,prisma,docker,git&perline=9" alt="Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, TensorFlow, PyTorch, OpenCV, PostgreSQL, MongoDB, Prisma, Docker, Git"/>
+</p>
 
-**Tools & Frameworks**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-## Featured Projects
-
-### 🔍 [UWSD — Unified Watch Surveillance Detection](https://github.com/adith1655/UWSD)
-AI-powered face recognition and surveillance system built with TypeScript. Designed for real-time identity detection and monitoring workflows.
-
-### 🤖 [Conversational AI Platform](https://github.com/adith1655/conversational-ai-platform)
-Deep learning conversational AI powered by Gemini 2.5. Full-featured chat interface with context-aware responses.
-
-### 🧠 [Gender Classification (CNN)](https://github.com/adith1655/gender-classification-python)
-Convolutional Neural Network that classifies gender from facial images using TensorFlow and Keras. Demonstrates end-to-end ML pipeline: data prep → training → evaluation.
-
-### 🔄 [LLM Extraction Pipeline](https://github.com/adith1655/llm-extraction-pipeline)
-Production-style Python pipeline that ingests text from files and URLs, extracts structured insights via LLM, and outputs JSON, CSV, and summary reports.
-
-### 🏃 [Multi-Object Tracking](https://github.com/adith1655/Multi-Object-Tracking)
-YOLOv8 + ByteTrack pipeline for detecting and tracking people in sports videos with stable unique IDs across frames. Includes Gradio web UI, YouTube URL support, and GPU acceleration.
-
-### 🏗️ [ConstructPay](https://github.com/adith1655/ConstructPay)
-Full-stack platform replacing paper muster rolls and manual PF/ESI compliance for India's metro construction firms. Role-aware, mobile-first, built with TypeScript.
-
----
-
-## GitHub Stats
+## GitHub stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=adith1655&theme=default&hide_border=true" height="150"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=adith1655&show_icons=true&hide=stars&hide_rank=true&hide_border=true&theme=github_dark"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=adith1655&show_icons=true&hide=stars&hide_rank=true&hide_border=true" alt="GitHub stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=adith1655&layout=compact&hide_border=true&theme=github_dark"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adith1655&layout=compact&hide_border=true" alt="Most used languages"/>
+  </picture>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=adith1655&hide_border=true&theme=github-dark-blue"/>
+    <img height="165" src="https://streak-stats.demolab.com?user=adith1655&hide_border=true" alt="Contribution streak"/>
+  </picture>
+</p>
